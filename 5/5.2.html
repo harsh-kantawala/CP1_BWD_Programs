@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CSS Positioning</title>
+<style>
+  .parent { position: relative; width: 350px; height: 300px; border: 2px dashed gray; }
+  .box { width: 120px; height: 120px; color: white; padding: 5px; }
+  .rel { position: relative; top: 20px; left: 20px; background: red; z-index: 1; }
+  .abs1 { position: absolute; top: 80px; left: 80px; background: green; z-index: 2; }
+  .abs2 { position: absolute; top: 140px; left: 140px; background: blue; z-index: 3; }
+</style>
+</head>
+<body>
+<h2>Relative, Absolute and Z-index</h2>
+<div class="parent">
+  <div class="box rel">Relative, z=1</div>
+  <div class="box abs1">Absolute, z=2</div>
+  <div class="box abs2">Absolute, z=3</div>
+</div>
+</body>
+</html>

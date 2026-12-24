@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Popup Boxes</title>
+</head>
+<body>
+<h2>Alert, Confirm and Prompt</h2>
+<button onclick="alert('This is an alert box')">Alert</button>
+<button onclick="doConfirm()">Confirm</button>
+<button onclick="doPrompt()">Prompt</button>
+<p id="out"></p>
+<script>
+function doConfirm() {
+  out.textContent = confirm("Do you want to continue?") ? "You pressed OK" : "You pressed Cancel";
+}
+function doPrompt() {
+  var name = prompt("Enter your name:");
+  out.textContent = name ? "Hello, " + name : "No name entered";
+}
+</script>
+</body>
+</html>

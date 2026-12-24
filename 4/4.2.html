@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Advanced Form</title>
+</head>
+<body>
+<h2>Advanced Form</h2>
+<form onsubmit="alert('Form submitted'); return false;">
+  <p>City (combo box): <input list="cities" name="city">
+    <datalist id="cities"><option value="Anand"><option value="Vadodara"><option value="Ahmedabad"></datalist></p>
+  <p>Date of birth: <input type="date" name="dob"></p>
+  <p>Upload resume: <input type="file" name="resume"></p>
+  <p>Search: <input type="search" name="search"></p>
+  <p>Skill level: <input type="range" min="0" max="100" value="50" oninput="val.textContent=this.value"> <span id="val">50</span></p>
+  <p>Website: <input type="url" name="url" placeholder="https://example.com"></p>
+  <p>Favourite color: <input type="color" value="#3366ff"></p>
+  <p>Email: <input type="email" name="email"></p>
+  <p>Age: <input type="number" min="16" max="60"></p>
+  <p>Time: <input type="time"></p>
+  <p>Phone: <input type="tel" pattern="[0-9]{10}" placeholder="10 digits"></p>
+  <p>Address:<br><textarea rows="3" cols="30"></textarea></p>
+  <input type="submit"> <input type="reset">
+</form>
+</body>
+</html>

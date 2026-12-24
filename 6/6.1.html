@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Image Overlay</title>
+<style>
+  .card { position: relative; width: 300px; height: 200px; margin: 40px auto; }
+  .card img { display: block; }
+  .overlay { position: absolute; inset: 0; background: rgba(0,0,0,.6); color: white;
+    display: flex; align-items: center; justify-content: center; font: 24px Arial;
+    opacity: 0; transition: opacity .4s; }
+  .card:hover .overlay, .card:focus .overlay { opacity: 1; }
+</style>
+</head>
+<body>
+<div class="card" tabindex="0">
+  <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='200'%3E%3Crect width='300' height='200' fill='skyblue'/%3E%3Ccircle cx='230' cy='55' r='30' fill='gold'/%3E%3Cpath d='M0 200L100 80L180 200Z' fill='seagreen'/%3E%3Cpath d='M90 200L200 110L300 200Z' fill='darkgreen'/%3E%3C/svg%3E" alt="Mountain scenery">
+  <div class="overlay">Beautiful Mountains</div>
+</div>
+</body>
+</html>

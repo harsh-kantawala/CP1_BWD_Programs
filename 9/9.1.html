@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Factorial</title>
+</head>
+<body>
+<h2>Factorial of a Number</h2>
+<button onclick="factorial()">Start</button>
+<script>
+function factorial() {
+  var input = prompt("Enter a number n:");
+  if (input === null) return;
+  var n = Number(input);
+  if (input.trim() === "" || !Number.isInteger(n) || n < 0) { alert("Enter a whole number 0 or more"); return; }
+  var fact = 1;
+  for (var i = 2; i <= n; i++) fact *= i;
+  alert("Factorial of " + n + " = " + fact);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maximum of Three</title>
+</head>
+<body>
+<h2>Maximum of Three Numbers</h2>
+<button onclick="findMax()">Start</button>
+<h3 id="out"></h3>
+<script>
+function maximum(a, b, c) {
+  if (a >= b && a >= c) return a;
+  else if (b >= c) return b;
+  else return c;
+}
+function findMax() {
+  var a = parseFloat(prompt("Enter first number:"));
+  var b = parseFloat(prompt("Enter second number:"));
+  var c = parseFloat(prompt("Enter third number:"));
+  if (isNaN(a) || isNaN(b) || isNaN(c)) out.textContent = "Please enter valid numbers";
+  else out.textContent = "Maximum is " + maximum(a, b, c);
+}
+</script>
+</body>
+</html>

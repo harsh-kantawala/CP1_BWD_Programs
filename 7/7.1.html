@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CSS Effects</title>
+<style>
+  body { margin: 0; min-height: 100vh; text-align: center; font-family: Verdana, sans-serif;
+    background: linear-gradient(135deg, #1e3c72, #6dd5fa); }
+  h1 { color: white; text-shadow: 3px 3px 6px black; padding-top: 30px; }
+  .gtext { font-size: 36px; font-weight: bold; background: linear-gradient(90deg, yellow, orange);
+    -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .card { width: 240px; margin: 20px auto; padding: 20px; background: white; border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0,0,0,.4); }
+  .ball { width: 60px; height: 60px; margin: 30px auto; border-radius: 50%;
+    background: radial-gradient(white, crimson); animation: bounce 1s infinite alternate ease-in; }
+  @keyframes bounce { from { transform: translateY(0); } to { transform: translateY(100px); } }
+</style>
+</head>
+<body>
+<h1>CSS Effects</h1>
+<p class="gtext">Gradient Text</p>
+<div class="card">This card has a box shadow.</div>
+<div class="ball"></div>
+</body>
+</html>

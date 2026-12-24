@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sum of Numbers</title>
+</head>
+<body>
+<h2>Sum of Entered Numbers</h2>
+<button onclick="addNumbers()">Start</button>
+<script>
+function addNumbers() {
+  var sum = 0;
+  do {
+    var input = prompt("Enter a number:");
+    if (input === null) break;
+    var n = Number(input);
+    if (input.trim() === "" || isNaN(n)) alert("Invalid number, it was not added");
+    else sum += n;
+  } while (confirm("Do you want to add another number?"));
+  alert("Sum of all numbers = " + sum);
+}
+</script>
+</body>
+</html>

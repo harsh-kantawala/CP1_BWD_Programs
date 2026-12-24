@@ -1,11 +1,26 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Basic Form</title>
 </head>
 <body>
-    
+<h2>Registration Form</h2>
+<form onsubmit="alert('Form submitted'); return false;">
+  <p>Name: <input type="text" name="name" required></p>
+  <p>Password: <input type="password" name="password" required></p>
+  <p>Hobbies:
+    <input type="checkbox" name="hobby" value="reading"> Reading
+    <input type="checkbox" name="hobby" value="sports"> Sports</p>
+  <p>Gender:
+    <input type="radio" name="gender" value="male"> Male
+    <input type="radio" name="gender" value="female"> Female</p>
+  <p>Course:
+    <select name="course"><option>BCA</option><option>BSc IT</option><option>BE</option></select></p>
+  <input type="submit" value="Submit">
+  <input type="reset" value="Reset">
+  <input type="button" value="Help" onclick="alert('Fill all fields')">
+</form>
 </body>
 </html>
